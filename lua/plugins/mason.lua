@@ -1,5 +1,3 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
-
 -- Customize Mason
 
 ---@type LazySpec
@@ -11,12 +9,12 @@ return {
     opts = {
       -- Make sure to use the names found in `:Mason`
       ensure_installed = {
-        "lua_ls",
+        "lua-language-server",
         "pyright",
         "ruff",
-        "r_language_server",
+        "r-languageserver",
         "marksman",
-        "bashls",
+        "bash-language-server",
         "sqlls",
         -- add more arguments for adding more language servers
       },

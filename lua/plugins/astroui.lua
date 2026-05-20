@@ -17,6 +17,18 @@ return {
       },
       astrodark = { -- a table of overrides/changes when applying the astrotheme theme
         -- Normal = { bg = "#000000" },
+        -- Muted red for errors
+        DiagnosticError = { fg = "#cc6666", bold = false },
+        DiagnosticSignError = { fg = "#cc6666", bold = false },
+
+        -- Muted yellow for warnings
+        DiagnosticWarn = { fg = "#d6bb6d", bold = false },
+
+        -- Muted blue-gray for suggestions
+        CopilotSuggestion = { fg = "#88aabb", italic = true },
+
+        -- Muted inlay hints
+        LspInlayHint = { fg = "#777777", bg = "#2c2c2c" },
       },
     },
     -- Icons can be configured throughout the interface
