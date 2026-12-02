@@ -9,23 +9,17 @@ return {
     opts = {
       -- Make sure to use the names found in `:Mason`
       ensure_installed = {
+        -- install language servers
         "lua-language-server",
-        "pyright",
+	"pyright",
         "ruff",
         "r-languageserver",
         "marksman",
         "bash-language-server",
         "sqlls",
         -- add more arguments for adding more language servers
-      },
-    },
-  },
-  -- use mason-null-ls to configure Formatters/Linter installation for null-ls sources
-  {
-    "jay-babu/mason-null-ls.nvim",
-    -- overrides `require("mason-null-ls").setup(...)`
-    opts = {
-      ensure_installed = {
+
+        -- install formatters
         "stylua",
         "markdownlint",
         "sqlfluff",
